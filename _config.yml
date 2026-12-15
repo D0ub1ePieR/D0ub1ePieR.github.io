@@ -1,28 +1,25 @@
-title: "仲奕杰"
-description: "Ph.D. Student at XXX University"
-url: "https://yourusername.github.io"
+title: "仲奕杰 | Yijie Zhong"
+description: "Ph.D. Student at Knowledge Computing Lab, Tongji University. Research interests include RAG, LLM & MLLM Agents, Memory Mechanisms, Information Extraction, and Personal Knowledge Management."
+url: "https://d0ub1epier.github.io"
 baseurl: ""
 
 author:
   name: "Yijie Zhong"
-  bio: "Ph.D. Student at XXX University. Research interests include XXX, XXX, and XXX."
+  bio: "Ph.D. Student at Knowledge Computing Lab, Tongji University. Research interests include RAG, LLM & MLLM Agents, Memory Mechanisms, Information Extraction, and Personal Knowledge Management."
   avatar: "assets/img/avatar.jpg"
 
 # Build settings
 markdown: kramdown
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
-
-# Collections for publications
-collections:
-  publications:
-    output: true
-    permalink: /:collection/:name/
 
 # Exclude from build
 exclude:
   - node_modules
   - vendor
   - .bundle
+  - .claude
+  - .jekyll-cache
+  - Gemfile
+  - Gemfile.lock
   - README.md

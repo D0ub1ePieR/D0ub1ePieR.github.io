@@ -1,0 +1,28 @@
+{% assign pub = include.pub %}
+<div class="publication" data-category="{{ pub.category }}" data-selected="{{ pub.selected }}">
+  {% if pub.figure %}
+  <div class="pub-figure">
+    <img src="{{ '/assets/img/' | append: pub.figure | relative_url }}" alt="{{ pub.title | escape }}" loading="lazy">
+  </div>
+  {% endif %}
+  <div class="pub-info">
+    <div class="pub-title">{{ pub.title }}</div>
+    <div class="pub-authors">{{ pub.authors }}</div>
+    <div class="pub-venue">{{ pub.venue }}</div>
+    {% assign has_valid_link = false %}
+    {% for link in pub.links %}
+      {% if link.url and link.url != '' and link.url != '#' %}
+        {% assign has_valid_link = true %}
+      {% endif %}
+    {% endfor %}
+    {% if has_valid_link %}
+    <div class="pub-links">
+      {% for link in pub.links %}
+        {% if link.url and link.url != '' and link.url != '#' %}
+        <a href="{{ link.url }}" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="{{ link.icon }}"></i> {{ link.label }}</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</div>

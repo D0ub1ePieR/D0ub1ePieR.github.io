@@ -1,0 +1,22 @@
+{% assign d = site.data[page.lang] | default: site.data.zh %}
+
+<div class="page-header">
+  <h1 class="section-title">{{ d.publications.title }}</h1>
+</div>
+
+<div class="pub-filters">
+  {% for filter in d.publications.filters %}
+  <button type="button" class="pub-filter-btn {% if filter.value == 'all' %}active{% endif %}" data-filter="{{ filter.value }}">{{ filter.label }}</button>
+  {% endfor %}
+</div>
+
+<div class="pub-view-toggle">
+  <button type="button" class="pub-view-btn active" data-view="full">{{ d.publications.view_toggle.full }}</button>
+  <button type="button" class="pub-view-btn" data-view="select">{{ d.publications.view_toggle.select }}</button>
+</div>
+
+<div class="publications-list">
+  {% for pub in d.publications.items %}
+    {% include publication-item.html pub=pub %}
+  {% endfor %}
+</div>

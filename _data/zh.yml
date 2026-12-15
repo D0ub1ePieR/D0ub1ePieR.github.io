@@ -3,13 +3,13 @@ lang_name: 中文
 nav:
   home: 首页
   publications: 论文
-  cv: 简历
 
 profile:
   name: 仲奕杰
   subtitle: 同济大学 博士研究生
+  cv_download: 简历下载
   bio: >
-    我是同济大学 <a href="https://tongji-kgllm.github.io/" target="_blank">Knowledge Computing Lab</a> 的博士研究生，师从王昊奋教授，于 2022 年在南京大学获得硕士学位，师从孙正兴教授。目前我的研究兴趣涵盖检索增强生成（RAG）与智能体（Agent）研究中的信息抽取、记忆与检索机制，尤其关注智能终端上的个人知识图谱构建、个人信息管理与个性化应用。截至目前，我已在顶级会议与期刊发表学术论文 16 篇，其中以第一作者身份发表 10 篇。另有 5 篇正在审稿中。
+    我是同济大学 <a href="https://tongji-kgllm.github.io/" target="_blank" rel="noopener noreferrer">Knowledge Computing Lab</a> 的博士研究生，师从王昊奋教授，于 2022 年在南京大学获得硕士学位，师从孙正兴教授。目前我的研究兴趣涵盖检索增强生成（RAG）与智能体（Agent）研究中的信息抽取、记忆与检索机制，尤其关注智能终端上的个人知识图谱构建、个人信息管理与个性化应用。截至目前，我已在 CVPR、ICCV、ACM MM、ACL、WWW、SIGIR、AAAI、IJCAI、TOIS、TMLR 等重要国际会议与期刊发表学术论文 19 篇，其中以第一作者身份发表 10 篇，另有 5 篇正在审稿中。
 
 news:
   title: 新闻动态
@@ -32,10 +32,10 @@ education:
   items:
     - date: "2022 - 至今"
       title: <strong>同济大学</strong> · 博士
-      subtitle: "设计创意学院，人工智能-设计学（工学），导师：王昊奋<br>2026年QS专业排名全球第16，亚洲第2"
+      subtitle: "设计创意学院，人工智能-设计学（工学），导师：王昊奋<br>2026 年 QS 艺术与设计专业排名全球第 16，亚洲第 2"
     - date: "2019 - 2022"
       title: <strong>南京大学</strong> · 硕士
-      subtitle: "计算机科学与技术系，计算机科学与技术，导师：孙正兴<br>国家重点实验室"
+      subtitle: "计算机科学与技术系，计算机科学与技术，导师：孙正兴<br>计算机软件新技术国家重点实验室"
     - date: "2015 - 2019"
       title: <strong>南京航空航天大学</strong> · 学士
       subtitle: "计算机科学与技术学院，信息安全"
@@ -44,14 +44,14 @@ research:
   title: 研究方向
   description: RAG、LLM & MLLM Agent、记忆机制、信息抽取、个人知识管理
   groups:
-    - label: Now
+    - label: 当前方向
       items:
         - RAG
         - LLM & MLLM Agent
         - Memory Mechanism
         - Information Extraction
         - Personal Knowledge Management
-    - label: Previous
+    - label: 过往方向
       items:
         - Salient & Camouflaged Object Detection
         - Image Matting
@@ -78,15 +78,27 @@ publications:
   # Example: assets/img/pub/pub01.jpg
   items:
     # --- Under Review ---
+    - title: "One Cue, the Right Episode: Evidence Recovery for Dialogue Memory"
+      authors: "<strong>Yijie Zhong</strong> et al."
+      venue: "International Conference on Learning Representations (ICLR), 2027, Under Review"
+      category: rag-knowledge
+      selected: false
+      links: []
+
     - title: "CAPTAIN: Cognitive Visual Profiling and Intent Navigation for Fine-grained Image Retrieval and Reasoning"
       authors: "<strong>Yijie Zhong</strong>, Jian Zhang, Hongye Liu, Zhaomang Sun, Hailong Yan, Jinwei Chen, Peng-Tao Jiang, Haofen Wang, Bo Li"
-      venue: "IEEE Transactions on Multimedia (TMM), Under Review"
-      category: rag-knowledge
+      venue: "World Wide Web Journal (WWWJ), Under Review"
+      category: mllm-agent
       selected: true
       figure: pub/pub17.jpg
-      links:
-        - icon: fas fa-file-pdf
-          label: Paper
+      links: []
+
+    - title: "From Passive Storage to Holistic Agent Memory"
+      authors: "<strong>Yijie Zhong</strong>, Haofen Wang"
+      venue: "AI Plus (Commentary), Under Review"
+      category: rag-knowledge
+      selected: false
+      links: []
 
     - title: "Synergizing RAG and Reasoning: A Systematic Review"
       authors: "Yunfan Gao, Yun Xiong, <strong>Yijie Zhong</strong>, Yuxi Bi, Ming Xue, Haofen Wang"
@@ -109,26 +121,6 @@ publications:
         - icon: fas fa-file-pdf
           label: Paper
           url: "https://arxiv.org/pdf/2602.20664"
-
-    - title: "R4DSG: Relative 4D Scene Graph Memory for Object-Centric Question Answering in Long Egocentric Video"
-      authors: "Ke Ma, Yamin Mao, Weiming Li, Shuai Tan, <strong>Yijie Zhong</strong>, Hao Chen, Haofen Wang, Meng Wang"
-      venue: "ACM Multimedia (MM), Under Review"
-      category: mllm-agent
-      selected: false
-      figure: pub/pub20.jpg
-      links:
-        - icon: fas fa-file-pdf
-          label: Paper
-
-    - title: "REPA-FPO: A Fisher Policy Optimization for Efficient Flow Matching Training"
-      authors: "Tianyi Zheng, Fengxiang Yang, <strong>Yijie Zhong</strong>, Jiayang Gao, Lv Tang, Jinwei Chen, Peng-Tao Jiang, Jia Wang, Bo Li"
-      venue: "Under Review"
-      category: visual-3d
-      selected: false
-      figure: pub/pub21.jpg
-      links:
-        - icon: fas fa-file-pdf
-          label: Paper
 
     # --- 2026 ---
     - title: "Hierarchical Textual Knowledge for Enhanced Image Clustering"
@@ -170,9 +162,30 @@ publications:
       category: rag-knowledge
       selected: false
       figure: pub/pub14.jpg
-      links:
-        - icon: fas fa-file-pdf
-          label: Paper
+      links: []
+
+    - title: "R4DSG: Relative 4D Scene Graph Memory for Object-Centric Question Answering in Long Egocentric Video"
+      authors: "Ke Ma, Yamin Mao, Weiming Li, Shuai Tan, <strong>Yijie Zhong</strong>, Hao Chen, Haofen Wang, Meng Wang"
+      venue: "ACM International Conference on Multimedia (ACM MM), 2026"
+      category: mllm-agent
+      selected: false
+      figure: pub/pub20.jpg
+      links: []
+
+    - title: "REPA-FPO: A Fisher Policy Optimization for Efficient Flow Matching Training"
+      authors: "Tianyi Zheng, Fengxiang Yang, <strong>Yijie Zhong</strong>, Jiayang Gao, Lv Tang, Jinwei Chen, Peng-Tao Jiang, Jia Wang, Bo Li"
+      venue: "Transactions on Machine Learning Research (TMLR), 2026"
+      category: visual-3d
+      selected: false
+      figure: pub/pub21.jpg
+      links: []
+
+    - title: "Cognitive-Load-Aware Personalized Text Rewriting via Reader–Text Alignment"
+      authors: "Yi Dai, <strong>Yijie Zhong</strong>, Huifang Du, Haofen Wang"
+      venue: "Data Intelligence, 2026"
+      category: rag-knowledge
+      selected: false
+      links: []
 
     - title: "U-NIAH: Unified RAG and LLM Evaluation for Long Context Needle-in-a-Haystack"
       authors: "Yunfan Gao, Yun Xiong, Wenlong Wu, Bohan Li, <strong>Yijie Zhong</strong>, Haofen Wang"
@@ -188,7 +201,7 @@ publications:
     # --- 2025 ---
     - title: "ODDA: An OODA-Driven Diverse Data Augmentation Framework for Low-Resource Relation Extraction"
       authors: "<strong>Yijie Zhong</strong>, Yunfan Gao, Xiaolian Zhang, Haofen Wang"
-      venue: "Annual Meeting of the Association for Computational Linguistics (ACL), 2025"
+      venue: "Findings of the Association for Computational Linguistics (ACL Findings), 2025"
       category: rag-knowledge
       selected: true
       figure: pub/pub10.jpg
@@ -257,7 +270,7 @@ publications:
 
     - title: "Category-Sensitive Incremental Learning for Image-Based 3D Shape Reconstruction"
       authors: "<strong>Yijie Zhong</strong>, Zhengxing Sun, Shoutong Luo, Yunhan Sun, Wei Zhang"
-      venue: "ACM International Conference on Multimedia (MMM), 2022"
+      venue: "International Conference on Multimedia Modeling (MMM), 2022"
       category: visual-3d
       selected: false
       figure: pub/pub05.jpg
@@ -314,7 +327,7 @@ publications:
 experience:
   title: 实习经历
   items:
-    - date: "2025.08 - 至今 · 上海"
+    - date: "2025.08 - 2026.08 · 上海"
       title: "<strong>vivo</strong> 影像算法研究部 BlueImage Lab"
       subtitle: 研究实习生
       description: >
@@ -322,7 +335,7 @@ experience:
           <li>探索面向相册场景的 RAG 问答与图像描述生成任务，设计了系统化的图像文本化算法，构建文本化记忆库以提升处理效率并全面覆盖视觉信息</li>
           <li>探索图像质量评估方法与对比方案的设计</li>
         </ul>
-    - date: "2023.09 - 2024.09 · 广东 深圳"
+    - date: "2023.12 - 2025.01 · 广东 深圳"
       title: "<strong>华为</strong> 2012 实验室 中央研究院 规划部"
       subtitle: 研究实习生
       description: >
@@ -330,7 +343,7 @@ experience:
           <li>参与"个人数据底座"构建，探索将终端设备中的多源异构用户数据转化为可用的个人知识库；发掘从用户被动写入到设备主动触发、从应用被动发起到环境主动触发的全流程可用业务场景</li>
           <li>针对短信、邮箱、备忘录等文本数据，设计个人 Schema 与知识抽取算法，并构建自动化数据构造流程；针对相册等图像数据，设计人物亲密度挖掘与事件挖掘算法</li>
           <li>针对海量输入与交互数据，探索记忆的写入、存储与检索机制，在降低噪声、避免冗余计算、提升存储效率与检索准确性的同时，支持多类型查询与多场景需求变化</li>
-          <li>与小艺、理论部、先进计算与存储实验室、终端 BG 预研部等部门紧密合作推动技术落地，相关算法最终成为技术秘密，并进入 Harmony 5.0 概念项目与 Harmony 5.1 技术管道</li>
+          <li>与小艺、理论部、先进计算与存储实验室、终端 BG 预研部等部门紧密合作推动技术落地，相关算法最终成为技术秘密，并进入 HarmonyOS 5.0 概念项目与 HarmonyOS 5.1 技术管道</li>
         </ul>
     - date: "2018.06 - 2018.09 · 江苏 南京"
       title: "<strong>华为</strong> 南京研究所 软件产品线"
@@ -356,7 +369,7 @@ talks:
 service:
   title: 学术服务
   description: >
-    累积审稿近百篇，协助审稿数十篇硕士、博士毕业论文与项目申报材料。
+    累计审稿近百篇，协助审稿数十篇硕士、博士毕业论文与项目申报材料。
   conference: 会议审稿人
   conference_items:
     - CVPR
